@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/28135/Desktop/test1112/build",
+  "command": "C:\\sapp\\mingw64\\bin\\gcc.exe -g -o CMakeFiles\\111.dir\\hello.c.obj -c C:\\Users\\28135\\Desktop\\test1112\\hello.c",
+  "file": "C:/Users/28135/Desktop/test1112/hello.c",
+  "output": "C:/Users/28135/Desktop/test1112/build/CMakeFiles/111.dir/hello.c.obj"
+}
+]
